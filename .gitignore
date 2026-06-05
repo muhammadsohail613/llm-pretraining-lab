@@ -1,0 +1,19 @@
+# Checkpoint files — too large for GitHub
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Generated data
+data/
+out-shakespeare-char/
+
+# System
+.DS_Store
+.env
